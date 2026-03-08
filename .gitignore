@@ -1,0 +1,32 @@
+# --- Maven ---
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# --- Eclipse IDE ---
+.settings/
+.project
+.classpath
+.metadata/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+
+# --- Serenity / Reportes ---
+# Aunque queremos el reporte, a veces los archivos temporales son muchos
+# Si prefieres subir el reporte final, elimina la siguiente línea:
+# target/site/serenity/
+
+# --- Otros ---
+.DS_Store
+*.log
+.idea/
+*.iml

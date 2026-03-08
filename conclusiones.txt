@@ -1,0 +1,24 @@
+============================================================
+HALLAZGOS Y CONCLUSIONES TÉCNICAS - RETO DE AUTOMATIZACIÓN
+============================================================
+
+HALLAZGOS TÉCNICOS:
+* Implementación del Patrón Screenplay: 
+  Se logró una separación de responsabilidades robusta, aislando los localizadores (UI) de las tareas de negocio (Tasks). Esto garantiza que el código sea altamente mantenible ante futuros cambios en el frontend.
+* Persistencia Dinámica de Datos: 
+  Se integró un gestor basado en archivos JSON, lo cual permite la persistencia de información (como selección de productos y datos de usuario) entre diferentes escenarios. Esta estrategia elimina la dependencia de estados rígidos y permite una ejecución de pruebas independiente y modular.
+* Optimización del Ciclo de Vida: 
+  Mediante la configuración global 'restart.browser.for.each = never' en Serenity, se logró una ejecución fluida y eficiente, evitando recargas innecesarias del navegador y optimizando los tiempos de respuesta del suite E2E.
+* Gestión de Datos con Scenario Outline: 
+  El uso de tablas 'Examples' en Cucumber permitió parametrizar las pruebas, facilitando la ejecución de múltiples flujos de compra sin necesidad de duplicar lógica en el código fuente.
+
+CONCLUSIONES:
+* Escalabilidad y Calidad: 
+  El proyecto demuestra que una arquitectura basada en Serenity BDD y Screenplay no solo cumple con el requisito funcional, sino que proporciona una infraestructura escalable, capaz de gestionar flujos complejos con múltiples llaves de datos de forma segura.
+* Trazabilidad y Evidencias: 
+  La automatización genera de forma nativa reportes interactivos (index.html) y evidencias visuales (capturas de pantalla) en cada paso, lo cual es fundamental para el diagnóstico rápido de errores y la transparencia en los procesos de auditoría técnica.
+* Madurez del Flujo E2E: 
+  La automatización del flujo desde la visualización del carrito hasta la confirmación de la compra valida la integridad del sistema bajo prueba, confirmando que las validaciones de negocio (mensajes de éxito mediante 'normalize-space') son precisas y resistentes a inestabilidades del entorno.
+
+Este reto técnico consolida las buenas prácticas de ingeniería de QA, priorizando la mantenibilidad, la reutilización de componentes y la claridad en el reporte de resultados.
+============================================================
